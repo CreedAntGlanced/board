@@ -8,4 +8,4 @@
 #   ! DINNER IS READY
 # Lines that begin with # are ignored.  Keep each message under 80 letters.
 
-2026-12-26 | Merry Christmas Baby Broseph!
+2026-12-26 | ! Merry Christmas Baby Broseph!
